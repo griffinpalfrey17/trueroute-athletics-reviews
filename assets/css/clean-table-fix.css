@@ -1,0 +1,129 @@
+/* 
+ * Clean Table Color Fix
+ * Replaces the overwhelming rainbow of colors with a minimal, readable design
+ */
+
+/* OVERRIDE ALL EXISTING COLOR CHAOS */
+.comparison-table td, 
+.rating-badge, 
+.nil-badge, 
+.scholarship-badge,
+[class*="badge"], 
+[class*="pill"], 
+[class*="tag"],
+.nil-high,
+.nil-medium, 
+.nil-low,
+.nil-none,
+.scholarship-available,
+.scholarship-unavailable,
+.scholarship-limited,
+.rating-excellent,
+.rating-good,
+.rating-poor,
+.rating-badge.rating-excellent,
+.rating-badge.rating-good,
+.rating-badge.rating-poor {
+    /* Reset all colors to clean, minimal design */
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    padding: 0.4rem 0.8rem !important;
+    border-radius: 6px !important;
+    font-weight: 500 !important;
+    font-size: 0.9rem !important;
+    text-align: center !important;
+    box-shadow: none !important;
+    transition: all 0.2s ease !important;
+}
+
+/* Subtle hover effect for interactivity */
+.comparison-table td:hover,
+.rating-badge:hover,
+.nil-badge:hover,
+.scholarship-badge:hover {
+    background: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Only use ONE accent color for truly important items */
+.scholarship-available,
+[data-scholarship="available"],
+.scholarship-badge[data-status="available"] {
+    background: rgba(125, 211, 252, 0.15) !important;
+    color: #7DD3FC !important;
+    border-color: rgba(125, 211, 252, 0.3) !important;
+}
+
+/* Everything else stays neutral */
+.scholarship-unavailable,
+.scholarship-limited,
+.nil-high,
+.nil-medium,
+.nil-low,
+.nil-none,
+[data-scholarship="unavailable"],
+[data-scholarship="limited"],
+[data-nil="high"],
+[data-nil="medium"],
+[data-nil="low"],
+[data-nil="none"] {
+    background: rgba(255, 255, 255, 0.06) !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Clean table headers */
+.comparison-table th {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+    padding: 1rem 0.5rem !important;
+    font-weight: 600 !important;
+}
+
+/* Clean table rows */
+.comparison-table tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.comparison-table tr:hover {
+    background: rgba(255, 255, 255, 0.02) !important;
+}
+
+/* Rating numbers - keep them simple */
+.comparison-table td:not(:first-child):not(:last-child) {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-weight: 600 !important;
+}
+
+/* Remove all the crazy color coding from programs.html inline styles */
+.comparison-table * {
+    background-color: unset !important;
+}
+
+/* Clean, minimal badges */
+.comparison-table .badge,
+.comparison-table .pill,
+.comparison-table .tag {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: rgba(255, 255, 255, 0.85) !important;
+    border: 1px solid rgba(255, 255, 255, 0.12) !important;
+    font-size: 0.85rem !important;
+    padding: 0.3rem 0.6rem !important;
+    border-radius: 4px !important;
+}
+
+/* Toggle buttons - also clean them up */
+.toggle-btn {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.toggle-btn.active {
+    background: rgba(125, 211, 252, 0.15) !important;
+    color: #7DD3FC !important;
+    border-color: rgba(125, 211, 252, 0.3) !important;
+}

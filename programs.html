@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="navigation-fix.css">
     <link rel="stylesheet" href="ui-enhancements.css">
     <link rel="stylesheet" href="modern-landscape.css">
+    <link rel="stylesheet" href="assets/css/clean-table-fix.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -176,51 +177,16 @@
             box-shadow: none !important;
         }
 
-        /* Scholarship status color coding */
-        .scholarship-available, [data-scholarship="available"], 
-        .scholarship-badge[data-status="available"] {
-            background: rgba(34, 197, 94, 0.7) !important;
-        }
+        /* All color coding removed - handled by clean-table-fix.css */
 
-        .scholarship-unavailable, [data-scholarship="unavailable"],
-        .scholarship-badge[data-status="unavailable"] {
-            background: rgba(239, 68, 68, 0.7) !important;
-        }
-
-        /* NIL level color coding */
-        .nil-high, [data-nil="high"], .nil-badge[data-level="high"] {
-            background: rgba(34, 197, 94, 0.7) !important;
-        }
-
-        .nil-medium, [data-nil="medium"], .nil-badge[data-level="medium"] {
-            background: rgba(234, 179, 8, 0.7) !important;
-        }
-
-        .nil-low, [data-nil="low"], .nil-badge[data-level="low"] {
-            background: rgba(239, 68, 68, 0.7) !important;
-        }
-
-        /* Rating number boxes - neutral styling */
-        .comparison-table td:not(:first-child):not(:last-child) {
-            background: rgba(255, 255, 255, 0.7) !important;
-            color: #000000 !important;
-        }
-
-        /* Button styling */
-        .view-btn, .btn-view {
-            background: rgba(255, 255, 255, 0.8) !important;
-            color: #000000 !important;
-            border: none !important;
-            border-radius: 4px;
-            padding: 0.5rem 1rem;
-        }
-
-        .save-btn, .btn-save {
-            background: rgba(59, 130, 246, 0.8) !important;
-            color: #ffffff !important;
-            border: none !important;
-            border-radius: 4px;
-            padding: 0.5rem 1rem;
+        /* Clean button styling - consistent with theme */
+        .view-btn, .btn-view, .save-btn, .btn-save {
+            background: rgba(255, 255, 255, 0.08) !important;
+            color: rgba(255, 255, 255, 0.9) !important;
+            border: 1px solid rgba(255, 255, 255, 0.15) !important;
+            border-radius: 6px !important;
+            padding: 0.5rem 1rem !important;
+            transition: all 0.2s ease !important;
         }
 
         /* Remove hover effects */
@@ -289,12 +255,37 @@
                 <span class="brand-text">TrueRoute</span>
             </div>
             <nav class="nav-menu">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="nil-info.html" class="nav-link">NIL Info</a>
-                <a href="transfer-data.html" class="nav-link">Transfers</a>
-                <a href="modern-landscape.html" class="nav-link">Modern Landscape</a>
-                <a href="write-review.html" class="nav-link">Write Review</a>
-                <a href="sign-in.html" class="nav-link login-btn">Sign In</a>
+                <div class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </div>
+                
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">About</a>
+                    <div class="dropdown-menu">
+                        <a href="our-why.html" class="dropdown-item">Our Why</a>
+                    </div>
+                </div>
+                
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Data</a>
+                    <div class="dropdown-menu">
+                        <a href="nil-info.html" class="dropdown-item">NIL Data</a>
+                        <a href="transfer-data.html" class="dropdown-item">Transfers</a>
+                        <a href="modern-landscape.html" class="dropdown-item">Modern Landscape</a>
+                    </div>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="saved-programs.html" class="nav-link">Saved Programs</a>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="write-review.html" class="nav-link">Write Review</a>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="sign-in.html" class="nav-link login-btn">Sign In</a>
+                </div>
             </nav>
             <div class="hamburger">
                 <span></span>

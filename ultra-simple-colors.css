@@ -1,0 +1,339 @@
+/* Ultra Simple Color System */
+/* ONLY Midnight Slate background + ONE accent color */
+
+/* FORCE Midnight Slate background EVERYWHERE */
+* {
+    background: #1A2B3C !important;
+}
+
+body, html, main, section, div, article, aside, header, footer,
+.container, .section, .card, .box, .panel, .wrapper,
+.analytics-dashboard, .tab-content, .overview-container,
+.financial-stats-grid, .reviews-container, .category-card,
+.financial-stat-card, .chart-card, .review-card,
+.stat-card, .program-card, .comparison-table,
+[class*="card"], [class*="box"], [class*="panel"],
+[class*="container"], [class*="wrapper"] {
+    background: #1A2B3C !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+}
+
+/* SINGLE UNIFIED CARD - All elements in one box with SUBTLE accent color */
+.financial-stat-card,
+.category-card,
+.chart-card,
+.review-card,
+.stat-card,
+.program-card,
+[class*="card"],
+[class*="box"],
+[class*="panel"] {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 1.5rem !important;
+    margin: 0.5rem !important;
+}
+
+/* Ensure ALL card sub-elements are transparent - ONE unified box */
+.card-header,
+.card-score,
+.card-metrics,
+.card-content,
+.card-label,
+.card-value,
+.card-subtitle,
+.metric-item,
+.metric-bar,
+.metric-fill,
+.stars,
+.chart-header,
+.chart-container,
+.review-header,
+.review-content,
+.review-rating,
+.category-card > *,
+.financial-stat-card > *,
+.chart-card > *,
+.review-card > * {
+    background: transparent !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0.5rem 0 !important;
+    box-shadow: none !important;
+}
+
+/* ALL text in cards should be white for contrast on dark cards */
+.financial-stat-card *,
+.category-card *,
+.chart-card *,
+.review-card *,
+.stat-card *,
+.program-card *,
+[class*="card"] *,
+[class*="box"] *,
+[class*="panel"] * {
+    color: #ffffff !important;
+    background: transparent !important;
+}
+
+/* Financial Tab - Unified cards */
+#financial-tab .financial-stats-grid {
+    background: #1A2B3C !important;
+}
+
+/* All financial cards use same SUBTLE approach */
+.financial-stat-card.scholarship,
+.financial-stat-card.nil,
+.financial-stat-card.aid,
+.financial-stat-card.total {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Statistics numbers - keep light blue for emphasis */
+.card-value,
+.stat-number,
+.financial-stat-card .card-value,
+.category-card .card-score,
+[class*="stat"] {
+    color: #7DD3FC !important;
+    background: transparent !important;
+    font-size: 3rem !important;
+    font-weight: 900 !important;
+    text-align: center !important;
+    padding: 1rem 0 !important;
+    border: none !important;
+    margin: 1rem 0 !important;
+}
+
+/* Labels and subtitles */
+.card-label,
+.card-subtitle,
+.nil-stat-label,
+.financial-stat-card .card-label,
+.financial-stat-card .card-subtitle {
+    color: #ffffff !important;
+    background: transparent !important;
+    font-size: 0.9rem !important;
+    text-align: center !important;
+}
+
+/* Remove ALL other background colors */
+.light-blue, .dark-blue, .navy, .blue,
+[style*="background-color"],
+[style*="background:"],
+[class*="bg-"] {
+    background: #1A2B3C !important;
+}
+
+/* DON'T override navigation - keep it consistent with other pages */
+/* Only override content buttons, not navigation */
+.btn, .button, .cta-btn {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 6px !important;
+}
+
+.btn:hover, .button:hover, .cta-btn:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+}
+
+/* Tab buttons */
+.tab-btn {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.tab-btn.active {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+}
+
+/* REVIEWS TAB - AGGRESSIVE OVERRIDE - ONLY TWO COLORS */
+
+/* Force entire reviews tab to Midnight Slate background */
+#reviews-tab,
+#reviews-tab *,
+#reviews-tab .reviews-container,
+#reviews-tab .reviews-container *,
+.reviews-main,
+.reviews-section {
+    background: #1A2B3C !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* FORCE sidebar to use same subtle styling as other cards */
+#reviews-tab .reviews-container > div:first-child {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 1.5rem !important;
+    margin: 1rem 0 !important;
+}
+
+/* Review cards get the same subtle styling */
+.review-post,
+.review-card,
+#reviews-tab [class*="review-"],
+.review-item,
+.student-review {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 1.5rem !important;
+    margin: 1rem 0 !important;
+}
+
+/* FORCE all review sub-elements to be transparent */
+#reviews-tab .review-post *,
+#reviews-tab .review-card *,
+#reviews-tab .reviewer-title,
+#reviews-tab .reviewer-name,
+#reviews-tab .review-content,
+#reviews-tab .review-header,
+#reviews-tab .review-rating,
+#reviews-tab .review-categories-grid,
+#reviews-tab .review-categories-grid *,
+#reviews-tab .category-rating-item,
+#reviews-tab .category-name,
+#reviews-tab .category-stars,
+#reviews-tab .category-score,
+#reviews-tab .review-actions,
+#reviews-tab .review-meta,
+#reviews-tab h3,
+#reviews-tab h4,
+#reviews-tab p,
+#reviews-tab span,
+#reviews-tab div {
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+}
+
+/* Remove ANY category boxes or colored elements */
+#reviews-tab .category-rating-item,
+#reviews-tab [class*="category-"],
+#reviews-tab [class*="rating-"],
+#reviews-tab [style*="background"] {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* NUCLEAR OPTION - Override everything in reviews tab */
+#reviews-tab .review-categories-grid > div,
+#reviews-tab .team-culture-environment,
+#reviews-tab .coaching-player-development,
+#reviews-tab .facilities-travel-experience,
+#reviews-tab .academic-support,
+#reviews-tab .burnout-balance,
+#reviews-tab .financial-transparency,
+#reviews-tab [class*="-environment"],
+#reviews-tab [class*="-development"],
+#reviews-tab [class*="-experience"],
+#reviews-tab [class*="-support"],
+#reviews-tab [class*="-balance"],
+#reviews-tab [class*="-transparency"] {
+    background: transparent !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    padding: 0.5rem 0 !important;
+    margin: 0 !important;
+}
+
+/* ELIMINATE ALL BRIGHT BLUE BACKGROUNDS */
+#reviews-tab [style*="#7DD3FC"],
+#reviews-tab [style*="#38BDF8"],
+#reviews-tab [style*="background: #7DD3FC"],
+#reviews-tab [style*="background-color: #7DD3FC"],
+#reviews-tab [style*="background: #38BDF8"],
+#reviews-tab [style*="background-color: #38BDF8"] {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Force stars to be visible */
+#reviews-tab .stars,
+#reviews-tab .rating-stars,
+#reviews-tab .category-stars {
+    color: #FCD34D !important;
+    background: transparent !important;
+}
+
+/* Ensure all text is readable */
+h1, h2, h3, h4, h5, h6, p, span, label, a {
+    color: #ffffff !important;
+    background: transparent !important;
+}
+
+/* Override any inline styles */
+[style] {
+    background: #1A2B3C !important;
+}
+
+/* FORCE proper header spacing - balanced between navigation and content */
+.analytics-header,
+.program-header,
+.page-header,
+#reviews-tab,
+.reviews-section {
+    padding-top: 120px !important;
+    margin-top: 0 !important;
+}
+
+/* Ensure main content areas have proper top spacing */
+.analytics-dashboard,
+.section {
+    padding-top: 120px !important;
+}
+
+/* Force container grids to have Midnight Slate background */
+.financial-stats-grid,
+.category-cards-grid,
+.charts-grid,
+.overview-container,
+.section {
+    background: #1A2B3C !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Individual cards within grids - SUBTLE accent */
+.financial-stats-grid > *,
+.category-cards-grid > *,
+.charts-grid > * {
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Hide metric bars - they create visual clutter */
+.metric-bar {
+    display: none !important;
+}
+
+/* Remove all hover effects and transitions */
+* {
+    transition: none !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+*:hover {
+    transform: none !important;
+    box-shadow: none !important;
+}

@@ -1,0 +1,409 @@
+/* Program Analytics Unified Styling */
+/* Ensures consistent design across Overview, Financial, and Reviews tabs */
+
+/* Global Background - Use Midnight Slate (#1A2B3C) consistently */
+body, html, main, section, .container, div, 
+.analytics-dashboard, .tab-content, .overview-container,
+.financial-stats-grid, .reviews-container {
+    background: #1A2B3C !important;
+}
+
+/* Page Headers - Consistent Typography with very tight spacing */
+.analytics-header {
+    padding-top: 120px !important;
+    padding-bottom: 10px !important;
+    margin-bottom: 0 !important;
+    text-align: center;
+}
+
+.analytics-header h1 {
+    font-size: 2.5rem !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    margin-bottom: 1rem !important;
+}
+
+.analytics-header p {
+    font-size: 1.1rem !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Section Headers - Consistent across all tabs */
+.section-header-centered h2,
+#financial-tab h2,
+#reviews-tab h2,
+.tab-content h2 {
+    font-size: 2rem !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    margin-bottom: 1rem !important;
+    text-align: center;
+}
+
+.section-header-centered p,
+#financial-tab p,
+#reviews-tab p {
+    font-size: 1rem !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    text-align: center;
+    margin-bottom: 1rem !important;
+}
+
+/* Very tight spacing for navigation and content */
+.tab-navigation {
+    margin-bottom: 0.5rem !important;
+    margin-top: 0 !important;
+}
+
+.section-header-centered {
+    margin-bottom: 1rem !important;
+    margin-top: 0 !important;
+}
+
+.section-header-centered h2 {
+    margin-bottom: 0.25rem !important;
+}
+
+.section-header-centered p {
+    margin-bottom: 0 !important;
+}
+
+/* Card Styling - Consistent glass-morphism */
+.category-card,
+.financial-stat-card,
+.chart-card,
+.review-card {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 12px !important;
+    padding: 1.5rem !important;
+    backdrop-filter: blur(10px) !important;
+    transition: all 0.2s ease !important;
+}
+
+.category-card:hover,
+.financial-stat-card:hover,
+.chart-card:hover {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: rgba(74, 144, 226, 0.3) !important;
+}
+
+/* Overview Tab - Category Cards */
+.category-cards-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)) !important;
+    gap: 2rem !important;
+    margin: 2rem 0 !important;
+}
+
+.category-card h3 {
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    margin-bottom: 1rem !important;
+}
+
+.card-score {
+    font-size: 2.5rem !important;
+    font-weight: 800 !important;
+    color: #7DD3FC !important;
+    text-align: center;
+    margin: 1rem 0 !important;
+}
+
+/* Star Ratings - Consistent golden color */
+.stars i {
+    color: #FCD34D !important;
+    font-size: 1.2rem !important;
+    margin: 0 0.1rem !important;
+    text-shadow: 0 0 4px rgba(252, 211, 77, 0.5) !important;
+}
+
+/* Metric Items - Clean styling */
+.metric-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    padding: 0.5rem 0;
+}
+
+.metric-label {
+    color: rgba(255, 255, 255, 0.9) !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+}
+
+.metric-value {
+    color: #7DD3FC !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+}
+
+/* Hide metric bars - use text values only */
+.metric-bar {
+    display: none !important;
+}
+
+/* Financial Tab - Homepage-style statistics */
+.financial-stats-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)) !important;
+    gap: 2rem !important;
+    margin: 2rem 0 !important;
+}
+
+.financial-stat-card .card-label {
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    margin-bottom: 0.5rem !important;
+    text-align: center;
+}
+
+.financial-stat-card .card-value {
+    font-size: 3.5rem !important;
+    font-weight: 900 !important;
+    color: #7DD3FC !important;
+    text-align: center !important;
+    margin: 1rem 0 !important;
+    font-family: 'Montserrat', sans-serif !important;
+    line-height: 1 !important;
+}
+
+.financial-stat-card .card-subtitle {
+    font-size: 0.85rem !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    text-align: center !important;
+    margin-top: 0.5rem !important;
+}
+
+/* Charts Section */
+.financial-charts {
+    margin-top: 3rem;
+}
+
+.charts-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)) !important;
+    gap: 2rem !important;
+}
+
+.chart-header h3 {
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.chart-subtitle {
+    font-size: 0.9rem !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    margin-bottom: 1.5rem !important;
+}
+
+.chart-container {
+    height: 300px;
+    position: relative;
+}
+
+/* Reviews Tab - Clean layout */
+.reviews-container {
+    display: grid !important;
+    grid-template-columns: 300px 1fr !important;
+    gap: 2rem !important;
+    margin-top: 2rem !important;
+}
+
+/* Reviews Sidebar - Light blue background */
+.reviews-container > div:first-child {
+    background: rgba(125, 211, 252, 0.15) !important;
+    border: 1px solid rgba(125, 211, 252, 0.3) !important;
+    border-radius: 12px !important;
+    padding: 1.5rem !important;
+    backdrop-filter: blur(10px) !important;
+}
+
+.reviews-container h3 {
+    font-size: 1.2rem !important;
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    margin-bottom: 1rem !important;
+}
+
+/* Review Cards */
+.review-card {
+    margin-bottom: 1.5rem !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.review-author {
+    font-weight: 600 !important;
+    color: #ffffff !important;
+    font-size: 1rem !important;
+}
+
+.review-date {
+    font-size: 0.85rem !important;
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.review-content {
+    color: rgba(255, 255, 255, 0.9) !important;
+    line-height: 1.6 !important;
+    margin-bottom: 1rem !important;
+}
+
+.review-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.review-rating .stars i {
+    color: #FCD34D !important;
+    font-size: 1rem !important;
+}
+
+/* Buttons - Consistent styling */
+.cta-btn,
+.filter-btn,
+.action-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 0.5rem !important;
+    padding: 0.75rem 1.5rem !important;
+    border-radius: 8px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+    border: none !important;
+    cursor: pointer !important;
+}
+
+.cta-btn.primary,
+.filter-btn.primary,
+.action-btn.primary {
+    background: linear-gradient(135deg, #4A90E2 0%, #357ABD 100%) !important;
+    color: white !important;
+}
+
+.cta-btn.secondary,
+.filter-btn.secondary,
+.action-btn.secondary {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+}
+
+.cta-btn:hover,
+.filter-btn:hover,
+.action-btn:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3) !important;
+}
+
+/* Tab Navigation - Consistent styling */
+.tab-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+    padding: 0 2rem;
+}
+
+.tab-btn {
+    padding: 0.75rem 1.5rem !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    color: rgba(255, 255, 255, 0.7) !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    font-weight: 500 !important;
+}
+
+.tab-btn.active {
+    background: rgba(74, 144, 226, 0.2) !important;
+    border-color: #4A90E2 !important;
+    color: #4A90E2 !important;
+}
+
+.tab-btn:hover {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+/* Spacing and Layout Consistency */
+.container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 2rem !important;
+}
+
+.section {
+    padding: 2rem 0 !important;
+}
+
+/* Remove any competing backgrounds */
+* {
+    box-sizing: border-box;
+}
+
+/* Ensure no white boxes appear */
+div[style*="background: white"],
+div[style*="background-color: white"],
+div[style*="background: #fff"],
+div[style*="background-color: #fff"] {
+    background: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    .category-cards-grid,
+    .financial-stats-grid,
+    .charts-grid {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .reviews-container {
+        grid-template-columns: 1fr !important;
+    }
+    
+    .financial-stat-card .card-value {
+        font-size: 2.5rem !important;
+    }
+    
+    .tab-navigation {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    
+    .tab-btn {
+        padding: 0.5rem 1rem !important;
+        font-size: 0.9rem !important;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .tab-navigation {
+        display: none;
+    }
+    
+    .tab-content {
+        display: block !important;
+    }
+}
