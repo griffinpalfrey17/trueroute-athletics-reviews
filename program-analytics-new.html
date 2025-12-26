@@ -11,11 +11,15 @@
     <link rel="stylesheet" href="navigation-fix.css">
     <link rel="stylesheet" href="ui-enhancements.css">
     <link rel="stylesheet" href="modern-landscape.css">
+    <link rel="stylesheet" href="assets/css/clean-table-fix.css">
+    <link rel="stylesheet" href="program-analytics-unified.css">
+    <link rel="stylesheet" href="ultra-simple-colors.css">
+    <link rel="stylesheet" href="dropdown-navigation.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <style>
-        /* Tab Content Switching */
+        /* Essential tab switching functionality */
         .tab-content {
             display: none;
         }
@@ -23,146 +27,26 @@
             display: block;
         }
         
-        /* Header Positioning */
+        /* FORCE header to show below navigation - tight spacing */
         .analytics-header {
-            padding-top: 140px !important;
-            padding-bottom: 40px !important;
+            padding-top: 120px !important;
+            padding-bottom: 10px !important;
+            margin-top: 0 !important;
+            margin-bottom: 0 !important;
         }
         
-        /* Reviews Sidebar - Light Blue */
-        #reviews-tab .reviews-container > div:first-child {
-            background: rgba(125, 211, 252, 0.9) !important;
-        }
-        
-        /* Metric Stars */
-        .metric-stars {
-            color: #FCD34D !important;
-            font-size: 0.9rem !important;
-            margin: 0 1rem !important;
-            text-shadow: 0 0 2px rgba(252, 211, 77, 0.5) !important;
-        }
-        
-        /* Hide metric bars - use stars instead */
-        .metric-bar {
-            display: none !important;
-        }
-        
-        .stars i {
-            color: #FFD700 !important;
-            font-size: 1.4rem !important;
-            margin: 0 0.2rem !important;
-            text-shadow: 0 0 4px rgba(255, 215, 0, 0.6) !important;
-            display: inline-block !important;
-        }
-        
-        /* Category cards grid */
-        .category-cards-grid {
-            display: grid !important;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)) !important;
-            gap: 2rem !important;
-            margin: 2rem 0 !important;
-        }
-        
-        
-        /* Financial tab complete redesign */
-        #financial-tab h3 {
-            color: #FFFFFF !important;
-            font-size: 1.8rem !important;
-            font-weight: 700 !important;
+        /* Very tight spacing between tabs and content */
+        .tab-navigation {
             margin-bottom: 0.5rem !important;
         }
         
-        #financial-tab .stat-number-new,
-        .financial-stat-card .card-value {
-            display: block !important;
-            color: #38BDF8 !important;
-            font-size: 4rem !important;
-            margin: 1rem 0 !important;
-            font-family: 'Montserrat', sans-serif !important;
-            line-height: 1 !important;
+        /* Minimal spacing in section headers */
+        .section-header-centered {
+            margin-bottom: 1rem !important;
         }
         
-        .nil-hero-stat-label, .nil-stat-label {
-            color: #ffffff !important;
-            font-size: 0.9rem;
-            font-weight: 500;
-            text-align: center;
-            display: block;
-            opacity: 0.9;
-        }
-
-        /* Force Modern Landscape background color everywhere */
-        body, html, main, section, .container, div {
-            background: #1A2B3C !important;
-        }
-
-        /* ELIMINATE ALL NAVY BOXES/CARDS SITE-WIDE */
-        .program-card, .stat-card, .comparison-table tr, .comparison-row, .program-row,
-        .card, .review-card, .analytics-card, .financial-card, .overview-card,
-        .team-culture-card, .coaching-card, .rating-card, .scholarship-card,
-        .nil-card, .filter-card, .sidebar-card, .content-card, .info-card,
-        .stats-card, .performance-card, .breakdown-card, .distribution-card,
-        .category-card, .section-card, .detail-card, .summary-card,
-        [class*="card"], [class*="box"], [class*="panel"], [class*="container"],
-        .chart-container, .rating-container, .filter-container, .review-container,
-        .team-culture-environment, .coaching-player-development,
-        .scholarship-distribution, .nil-value-distribution, .financial-aid-types,
-        .filter-sort, .basketball-position, .minimum-rating,
-        .university-card, .program-overview-card {
-            background: transparent !important;
-            border: none !important;
-            box-shadow: none !important;
-            transition: none !important;
-            backdrop-filter: none !important;
-        }
-
-        /* Remove ALL hover effects */
-        .program-card:hover, .stat-card:hover, .card:hover, .review-card:hover,
-        .analytics-card:hover, .financial-card:hover, .overview-card:hover,
-        [class*="card"]:hover, [class*="box"]:hover, [class*="panel"]:hover,
-        [class*="container"]:hover {
-            background: transparent !important;
-            border: none !important;
-            box-shadow: none !important;
-            transform: none !important;
-            backdrop-filter: none !important;
-        }
-        
-        /* Reviews Tab - Consistent Formatting */
-        #reviews-tab .review-post,
-        #reviews-tab .review-card,
-        #reviews-tab [class*="review"] {
-            background: transparent !important;
-            border: 2px solid rgba(56, 189, 248, 0.4) !important;
-            border-radius: 16px !important;
-            padding: 2rem !important;
-            margin-bottom: 2rem !important;
-            box-shadow: none !important;
-        }
-        
-        /* Review text colors for transparent backgrounds */
-        #reviews-tab .review-post h3,
-        #reviews-tab .review-post .review-title,
-        #reviews-tab .reviewer-title,
-        #reviews-tab .reviewer-name {
-            color: #FFFFFF !important;
-            font-weight: 700 !important;
-        }
-        
-        #reviews-tab .review-post p,
-        #reviews-tab .review-content p {
-            color: rgba(255, 255, 255, 0.9) !important;
-        }
-        
-        /* Category rating boxes in reviews */
-        #reviews-tab .category-rating-item,
-        #reviews-tab .review-categories-grid > div {
-            background: #0B1C2E !important;
-            border: 2px solid #38BDF8 !important;
-            border-radius: 12px !important;
-            padding: 1rem !important;
-            text-align: center !important;
-            margin: 0.5rem !important;
+        .section-header-centered h2 {
+            margin-bottom: 0.25rem !important;
         }
         
         #reviews-tab .category-name {
@@ -231,12 +115,37 @@
                 <span class="brand-text">TrueRoute</span>
             </div>
             <nav class="nav-menu">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="nil-info.html" class="nav-link">NIL Info</a>
-                <a href="transfer-data.html" class="nav-link">Transfers</a>
-                <a href="modern-landscape.html" class="nav-link">Modern Landscape</a>
-                <a href="write-review.html" class="nav-link">Write Review</a>
-                <a href="sign-in.html" class="nav-link login-btn">Sign In</a>
+                <div class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </div>
+                
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">About</a>
+                    <div class="dropdown-menu">
+                        <a href="our-why.html" class="dropdown-item">Our Why</a>
+                    </div>
+                </div>
+                
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle">Data</a>
+                    <div class="dropdown-menu">
+                        <a href="nil-info.html" class="dropdown-item">NIL Data</a>
+                        <a href="transfer-data.html" class="dropdown-item">Transfers</a>
+                        <a href="modern-landscape.html" class="dropdown-item">Modern Landscape</a>
+                    </div>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="saved-programs.html" class="nav-link">Saved Programs</a>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="write-review.html" class="nav-link">Write Review</a>
+                </div>
+                
+                <div class="nav-item">
+                    <a href="sign-in.html" class="nav-link login-btn">Sign In</a>
+                </div>
             </nav>
             <div class="hamburger">
                 <span></span>
@@ -626,30 +535,30 @@
                 <!-- Main Layout: Sidebar + Reviews -->
                 <div style="display: grid; grid-template-columns: 300px 1fr; gap: 2rem; margin-top: 2rem;">
                     <!-- Left Sidebar -->
-                    <div style="background: #7DD3FC !important; border: 2px solid #38BDF8 !important; border-radius: 12px; padding: 1.5rem; height: fit-content; box-shadow: 0 4px 20px rgba(56, 189, 248, 0.2);">
-                        <h3 style="color: #0B1C2E; font-size: 1.2rem; font-weight: 700; margin-bottom: 1.5rem;">Filter & Sort</h3>
+                    <div style="background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; padding: 1.5rem; height: fit-content;">
+                        <h3 style="color: #ffffff; font-size: 1.2rem; font-weight: 700; margin-bottom: 1.5rem;">Filter & Sort</h3>
                         
                         <!-- Position Filter -->
                         <div style="margin-bottom: 2rem;">
-                            <h4 style="color: #0B1C2E; font-weight: 700; margin-bottom: 1rem;">Basketball Position</h4>
+                            <h4 style="color: #ffffff; font-weight: 700; margin-bottom: 1rem;">Basketball Position</h4>
                             <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
-                                    <input type="checkbox" style="accent-color: #38BDF8;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                    <input type="checkbox">
                                     Point Guard (12)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Shooting Guard (18)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Small Forward (15)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Power Forward (9)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Center (7)
                                 </label>
@@ -658,21 +567,21 @@
 
                         <!-- Rating Filter -->
                         <div style="margin-bottom: 2rem;">
-                            <h4 style="color: #0B1C2E; font-weight: 700; margin-bottom: 1rem;">Minimum Rating</h4>
+                            <h4 style="color: #ffffff; font-weight: 700; margin-bottom: 1rem;">Minimum Rating</h4>
                             <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="radio" name="rating" value="5" style="accent-color: #38BDF8;">
                                     ★★★★★ 5 Stars (8)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="radio" name="rating" value="4" style="accent-color: #38BDF8;">
                                     ★★★★☆ 4+ Stars (23)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="radio" name="rating" value="3" style="accent-color: #38BDF8;">
                                     ★★★☆☆ 3+ Stars (41)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="radio" name="rating" value="all" checked style="accent-color: #38BDF8;">
                                     All Ratings (61)
                                 </label>
@@ -681,21 +590,21 @@
 
                         <!-- Class Year Filter -->
                         <div style="margin-bottom: 2rem;">
-                            <h4 style="color: #0B1C2E; font-weight: 700; margin-bottom: 1rem;">Class Year</h4>
+                            <h4 style="color: #ffffff; font-weight: 700; margin-bottom: 1rem;">Class Year</h4>
                             <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Class of 2024 (14)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Class of 2023 (19)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Class of 2022 (16)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Class of 2021 (12)
                                 </label>
@@ -704,21 +613,21 @@
 
                         <!-- Financial Filter -->
                         <div style="margin-bottom: 2rem;">
-                            <h4 style="color: #0B1C2E; font-weight: 700; margin-bottom: 1rem;">Financial Support</h4>
+                            <h4 style="color: #ffffff; font-weight: 700; margin-bottom: 1rem;">Financial Support</h4>
                             <div style="display: flex; flex-direction: column; gap: 0.5rem;">
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Full Scholarships (11)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Partial Scholarships (28)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     NIL Opportunities (35)
                                 </label>
-                                <label style="color: #0B1C2E; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
+                                <label style="color: #ffffff; display: flex; align-items: center; gap: 0.5rem; cursor: pointer;">
                                     <input type="checkbox" style="accent-color: #38BDF8;">
                                     Academic Aid (22)
                                 </label>
@@ -726,7 +635,7 @@
                         </div>
 
                         <!-- Clear Filters Button -->
-                        <button style="background: #38BDF8; color: white; border: none; border-radius: 8px; padding: 0.75rem 1.5rem; font-weight: 600; cursor: pointer; width: 100%; margin-top: 1rem;">
+                        <button style="background: rgba(255, 255, 255, 0.1); color: #ffffff; border: 1px solid rgba(255, 255, 255, 0.3); border-radius: 8px; padding: 0.75rem 1.5rem; font-weight: 600; cursor: pointer; width: 100%; margin-top: 1rem;">
                             Clear All Filters
                         </button>
                     </div>
@@ -2081,6 +1990,47 @@
             console.log('Reviews updated successfully');
         }
     });
+    
+    // Dropdown Navigation JavaScript
+    const dropdowns = document.querySelectorAll('.dropdown');
+    
+    dropdowns.forEach(dropdown => {
+        const toggle = dropdown.querySelector('.dropdown-toggle');
+        
+        toggle.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Close other dropdowns
+            dropdowns.forEach(otherDropdown => {
+                if (otherDropdown !== dropdown) {
+                    otherDropdown.classList.remove('active');
+                }
+            });
+            
+            // Toggle current dropdown
+            dropdown.classList.toggle('active');
+        });
+    });
+    
+    // Close dropdowns when clicking outside
+    document.addEventListener('click', function(e) {
+        if (!e.target.closest('.dropdown')) {
+            dropdowns.forEach(dropdown => {
+                dropdown.classList.remove('active');
+            });
+        }
+    });
+    
+    // Handle mobile menu
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('.nav-menu');
+    
+    if (hamburger && navMenu) {
+        hamburger.addEventListener('click', function() {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+    }
     </script>
 </body>
 </html>
